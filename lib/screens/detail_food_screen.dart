@@ -15,7 +15,7 @@ class _DetailFoodScreenState extends State<DetailFoodScreen> {
 
   @override
   Widget build(BuildContext context) {
-    final colorScheme = Theme.of(context).colorScheme;
+
 
     return Scaffold(
       extendBodyBehindAppBar: true,
@@ -144,8 +144,6 @@ class _DetailFoodScreenState extends State<DetailFoodScreen> {
                                 ingredient,
                                 style: const TextStyle(fontSize: 13),
                               ),
-                              backgroundColor:
-                                  colorScheme.surfaceContainerHighest,
                               side: BorderSide.none,
                               padding: const EdgeInsets.symmetric(
                                 horizontal: 4,
